@@ -1397,6 +1397,7 @@
 
 ## javascript 
 
+- [njuj/unwrap](https://github.com/njuj/unwrap) - Peel the obfuscation off malicious PowerShell, JavaScript, VBScript and batch, layer by layer, statically. Opens .lnk shortcuts and .hta/.html too. Verified against the real interpreters. Zero depende
 - [roccomuso/kickthemout](https://github.com/roccomuso/kickthemout) - :bomb: Kick devices off your network by performing an ARP Spoof attack with Node.js.
 - [OWASP/cve-lite-cli](https://github.com/OWASP/cve-lite-cli) - Fast, developer-friendly dependency vulnerability scanner for JavaScript, TypeScript and Python: local lockfile and requirements scanning, OSV matching, direct vs transitive visibility, --fix, SBOMs, 
 - [rezarahiminia/livescoreFootball](https://github.com/rezarahiminia/livescoreFootball) - Free open-source football API and live score center for Premier League, LaLiga, fixtures, results, standings and match events.
@@ -2244,6 +2245,7 @@
 
 ## powershell 
 
+- [njuj/unwrap](https://github.com/njuj/unwrap) - Peel the obfuscation off malicious PowerShell, JavaScript, VBScript and batch, layer by layer, statically. Opens .lnk shortcuts and .hta/.html too. Verified against the real interpreters. Zero depende
 - [g4bri-3l3/HostBadger](https://github.com/g4bri-3l3/HostBadger) - Windows host hardening auditor and remediation tool in PowerShell: CIS, DISA STIG, Essential Eight checks, reversible fixes, optional AI analysis
 - [flick9000/winscript](https://github.com/flick9000/winscript) - Open-source tool to build your Windows script from scratch. It includes debloat, privacy, performance & app installing scripts.
 - [LETHAL-FORENSICS/MemProcFS-Analyzer](https://github.com/LETHAL-FORENSICS/MemProcFS-Analyzer) - MemProcFS-Analyzer - Automated Forensic Analysis of Windows Memory Dumps for DFIR
@@ -2285,6 +2287,7 @@
 
 ## python 
 
+- [njuj/unwrap](https://github.com/njuj/unwrap) - Peel the obfuscation off malicious PowerShell, JavaScript, VBScript and batch, layer by layer, statically. Opens .lnk shortcuts and .hta/.html too. Verified against the real interpreters. Zero depende
 - [OSINT-Experts-Society/Consensus-OSINT](https://github.com/OSINT-Experts-Society/Consensus-OSINT) - 🔎 Username, email & phone OSINT — 9,700+ lookup checks from 19 projects, with profile enrichment, bulk searches, evidence graphs and expert-reviewed updates.
 - [NandhaKishorM/laya](https://github.com/NandhaKishorM/laya) - Non-autoregressive System 1 decision engine. Typed choice, score and yes/no decisions over any text in a single forward pass, in 100+ languages, with a router that picks the right checkpoint per reque
 - [Pantheon-Security/medusa](https://github.com/Pantheon-Security/medusa) - AI-first security scanner. NEW in v2026.7: Claude Code compromise detection — vet .claude/ hooks, permissions & skills before you clone — plus an always-on AI attack-signature scanner and native Rust 
