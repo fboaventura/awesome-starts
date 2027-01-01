@@ -313,7 +313,7 @@
 
 ## Java 
 
-- [open-web-security/open-suite](https://github.com/open-web-security/open-suite) - Free and open-source web security testing suite: intercepting proxy, Repeater, Intruder, Collaborator and a built-in ZAP scanner. Linux, macOS and Windows. AGPL-3.0.
+- [osert-org/osert-suite](https://github.com/osert-org/osert-suite) - OSERT Suite: free and open-source web security testing. Intercepting proxy, Repeater, Intruder, Collaborator and a built-in ZAP scanner. Linux, macOS and Windows. AGPL-3.0.
 - [davimatosms/Arara-voice](https://github.com/davimatosms/Arara-voice) - Ditado por voz grátis, open source e 100% local para português do Brasil (Windows e macOS). Whisper no seu computador: aperte o atalho, fale e o texto é colado no cursor. Free offline voice typing / s
 - [NotYuSheng/TracePcap](https://github.com/NotYuSheng/TracePcap) - Open-source, self-hosted PCAP analyzer for network forensics: device discovery, network maps, Suricata and nDPI threat detection, change monitoring, and local-LLM incident stories. Runs fully offline.
 - [opendataloader-project/opendataloader-pdf](https://github.com/opendataloader-project/opendataloader-pdf) - PDF Parser for AI-ready data. Open-source.
@@ -327,6 +327,7 @@
 
 ## JavaScript 
 
+- [lanaivory/Year-in-progress-365](https://github.com/lanaivory/Year-in-progress-365) - A minimalist iOS widget that visualizes the year as 365 dots a quiet daily reminder that progress is happening one day at a time. Available in light☀️, dark 🌙, pink 🎀, & blue 🦋
 - [cloudflare/security-audit-skill](https://github.com/cloudflare/security-audit-skill) - A coding-agent skill for multi-phase security audits with independently verified, machine-readable findings
 - [danoszz/penthera](https://github.com/danoszz/penthera) - Check your vibe-coded app for leaked keys, open data and risky packages before you launch. Free, runs on your machine.
 - [coolstartnow/isms-builder](https://github.com/coolstartnow/isms-builder) - Self-hosted Information Security Management System — ISO 27001, NIS2, GDPR/DSGVO, BSI IT-Grundschutz
@@ -569,7 +570,7 @@
 - [intelowlproject/IntelOwl](https://github.com/intelowlproject/IntelOwl) - IntelOwl: manage your Threat Intelligence at scale
 - [CyberCX-STA/PurpleOps](https://github.com/CyberCX-STA/PurpleOps) - An open-source self-hosted purple team management web application.
 - [chm0dx/creepyCrawler](https://github.com/chm0dx/creepyCrawler) - OSINT tool to crawl a site and extract useful recon info.
-- [PabloLec/RecoverPy](https://github.com/PabloLec/RecoverPy) - Search disks, partitions and disk images for lost or deleted text, on Linux, Windows and macOS
+- [PabloLec/RecoverPy](https://github.com/PabloLec/RecoverPy) - Search disks, partitions and disk images for lost or deleted data, on Linux, Windows and macOS
 - [infobyte/emploleaks](https://github.com/infobyte/emploleaks) - An OSINT tool that helps detect members of a company with leaked credentials
 - [pablosnt/rekono](https://github.com/pablosnt/rekono) - Offensive security platform that automates attack surface discovery and vulnerability management
 - [CERT-Polska/Artemis](https://github.com/CERT-Polska/Artemis) - A modular vulnerability scanner with automatic report generation capabilities.
@@ -839,6 +840,7 @@
 
 ## TypeScript 
 
+- [Get-Concord-AI/concord-mcp](https://github.com/Get-Concord-AI/concord-mcp) - Live messaging for coding agents
 - [Pouzor/homelable](https://github.com/Pouzor/homelable) - Self-hosted homelab infrastructure visualizer — interactive network diagram with live status monitoring
 - [sherwinvishesh/clara](https://github.com/sherwinvishesh/clara) - Project management for software teams that work with coding agents. The board is Markdown in your repo; people use a CLI and a web board, agents use MCP.
 - [CybeDefend/cybedefend](https://github.com/CybeDefend/cybedefend) - Agentic ASPM, the open source Snyk alternative. A full security audit in one command
