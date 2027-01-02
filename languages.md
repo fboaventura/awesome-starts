@@ -119,7 +119,7 @@
 
 ## Go 
 
-- [WhoisMonesh/kube-forge](https://github.com/WhoisMonesh/kube-forge) - Independent, lightweight Kubernetes certification simulator (CKA/CKAD/CKS/KCNA/KCSA) with k3s, xterm.js, noVNC Firefox docs, seeded randomized tasks, and zero external Go deps.
+- [WhoisMonesh/kube-forge](https://github.com/WhoisMonesh/kube-forge) - Independent Kubernetes certification simulator (CKA/CKAD/CKS/KCNA/KCSA + 20 Capstone SEV-1 labs — 248 tasks) with k3s, zero-install browser WASM, xterm.js, noVNC docs, and zero external Go deps.
 - [jlruedab/clifr](https://github.com/jlruedab/clifr) - clifr is a Linux System Flight Recorder (SFR) that continuously captures processes, connections, open files and system counters, then shows accurate ps, ss, lsof, top (and 50+ other) tools' full-outpu
 - [dataiku/kiji-proxy](https://github.com/dataiku/kiji-proxy) - Privacy proxy for your OpenAI requests
 - [mutex-solutions/proxcloud](https://github.com/mutex-solutions/proxcloud) - Self-service cloud and usage billing for Proxmox VE: multi-tenant VMs, networks, managed Kubernetes, databases and sandboxes via web console or API.
@@ -497,6 +497,7 @@
 
 ## Python 
 
+- [bellingcat/ShadowFinder](https://github.com/bellingcat/ShadowFinder) - Find possible locations of shadows around the world
 - [armourinfosec/nexamart-sqli-range](https://github.com/armourinfosec/nexamart-sqli-range) - Local, self-contained SQL injection training range: a realistic e-commerce shop with 72 labs across MySQL, PostgreSQL, SQLite and SQL Server on five levels up to Insane, 49 of them through REST, SOAP 
 - [ancientswede/RavenTrap](https://github.com/ancientswede/RavenTrap) - Attacker intelligence for a homelab honeypot: a page per attacker, campaigns, session replays, bait detection and firewall blocklists. Python stdlib, no dependencies.
 - [Agents365-ai/drawio-skill](https://github.com/Agents365-ai/drawio-skill) - Agent skill that turns natural language, code, Terraform/K8s, Docker Compose, CI pipelines, SQL, OpenAPI, AsyncAPI, Protobuf and GraphQL into editable, tested draw.io architecture diagrams: incrementa
@@ -596,7 +597,7 @@
 - [charles-001/dolphie](https://github.com/charles-001/dolphie) - Your single pane of glass for real-time analytics into MySQL/MariaDB & ProxySQL
 - [shobrook/wut](https://github.com/shobrook/wut) - A terminal assistant for the hopelessly confused
 - [Frissi0n/GTFONow](https://github.com/Frissi0n/GTFONow) - Automatic privilege escalation for misconfigured capabilities, sudo and suid binaries using GTFOBins.
-- [oxsecurity/megalinter](https://github.com/oxsecurity/megalinter) - 🦙 MegaLinter analyzes 50 languages, 22 formats, 21 tooling formats, excessive copy-pastes, spelling mistakes and security issues in your repository sources with a GitHub Action, other CI tools or loca
+- [oxsecurity/megalinter](https://github.com/oxsecurity/megalinter) - 🦙 Lint your whole repository in one command: 66 languages, 22 formats, security, spelling and copy-pastes. In CI, on your machine, or as the guardrail of your coding agent.
 - [pirxthepilot/wtfis](https://github.com/pirxthepilot/wtfis) - Passive hostname, domain and IP lookup tool for non-robots
 - [arxhr007/Aliens_eye](https://github.com/arxhr007/Aliens_eye) - AI powered OSINT engine to discover and map 8,000+ social media identities across the web
 - [t3l3machus/Villain](https://github.com/t3l3machus/Villain) - Villain is a high level stage 0/1 C2 framework that can handle multiple reverse TCP & HoaxShell-based shells, enhance their functionality with additional features (commands, utilities) and share them 
@@ -714,7 +715,7 @@
 - [fioletoven/b4n](https://github.com/fioletoven/b4n) - Terminal user interface (TUI) for Kubernetes API written in Rust
 - [dmux/EchoBrain](https://github.com/dmux/EchoBrain) - 
 - [514-labs/dnsglobe](https://github.com/514-labs/dnsglobe) - Global DNS propagation checker TUI — watch a DNS record propagate across 34 public resolvers worldwide, on a world map in your terminal
-- [mongodb/kingfisher](https://github.com/mongodb/kingfisher) - Detect secrets. Validate them live. Map blast radius. Revoke fast. Run the CLI or embed in Rust, Python, or Node.js.
+- [mongodb/kingfisher](https://github.com/mongodb/kingfisher) - Fast Rust secret scanner to find, validate, map blast radius, redact, and revoke leaked credentials --- CLI plus Rust, Python, and Node.js SDKs
 - [tw93/Pake](https://github.com/tw93/Pake) - Turn any website into a lightweight desktop app with one command, on macOS, Windows and Linux.
 - [fabriziosalmi/proxxx](https://github.com/fabriziosalmi/proxxx) - Terminal cockpit for Proxmox VE & PBS: Rust TUI + CLI, single static binary, eight-stage commit gate, no agent on the cluster.
 - [Rodrigodd/strace-tui](https://github.com/Rodrigodd/strace-tui) - A terminal user interface (TUI) for visualizing and exploring strace output
